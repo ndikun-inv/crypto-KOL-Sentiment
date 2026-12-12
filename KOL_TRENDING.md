@@ -4,110 +4,110 @@
 
 | Time (WIB) | Source | Coins | Sentiment | Title |
 |------------|--------|-------|-----------|-------|
-| 2026-12-11 08:55:59 | The Defiant | BTC,ETH | Neutral | [Crypto Market Drops as US Data Dashes Rate Cut Hopes](https://thedefiant.io/example1) |
-| 2026-12-11 06:55:59 | Glassnode | BTC | Negative | [Bitcoin On-Chain Signals Weakening Momentum](https://glassnode.com/example2) |
+| 2026-12-12 03:55:03 | The Defiant | BTC,ETH | Neutral | [Crypto Market Drops as US Data Dashes Rate Cut Hopes](https://thedefiant.io/example1) |
+| 2026-12-12 01:55:03 | Glassnode | BTC | Negative | [Bitcoin On-Chain Signals Weakening Momentum](https://glassnode.com/example2) |
 
 ## 🚀 Dynamic Trending Coins (Top 100)
 
 | Rank | Coin | Symbol | Market Cap (USD) | 24h Volume (USD) |
 |------|------|--------|------------------|------------------|
-| 1 | Bitcoin | BTC | 941,629,112,757 | 30,187,365,588 |
-| 2 | Ethereum | ETH | 177,451,942,550 | 8,946,500,341 |
-| 3 | Tether | USDT | 171,813,630,204 | 41,553,939,067 |
-| 4 | USDC | USDC | 69,614,471,999 | 12,506,395,276 |
-| 5 | BNB | BNB | 58,183,152,958 | 503,231,061 |
-| 6 | XRP | XRP | 49,833,822,928 | 1,076,870,083 |
-| 7 | Solana | SOL | 34,026,614,322 | 2,469,806,271 |
-| 8 | Figure Heloc | FIGR_HELOC | 28,005,508,425 | 603,620,791 |
-| 9 | TRON | TRX | 25,644,367,804 | 394,683,850 |
-| 10 | Hyperliquid | HYPE | 14,050,965,844 | 784,707,847 |
-| 11 | Zcash | ZEC | 12,310,216,947 | 600,260,329 |
-| 12 | LEO Token | LEO | 8,566,140,802 | 961,632 |
-| 13 | Dogecoin | DOGE | 7,433,380,079 | 371,021,847 |
-| 14 | USDS | USDS | 7,044,151,207 | 312,735,888 |
-| 15 | Monero | XMR | 6,483,808,517 | 41,688,252 |
-| 16 | WhiteBIT Coin | WBT | 5,741,761,080 | 154,808,216 |
-| 17 | Chainlink | LINK | 5,441,715,376 | 190,513,102 |
-| 18 | Cardano | ADA | 4,702,751,101 | 187,815,562 |
-| 19 | Ethena USDe | USDE | 4,606,039,560 | 43,374,136 |
-| 20 | Stellar | XLM | 4,274,273,286 | 151,567,599 |
-| 21 | Dai | DAI | 4,202,624,900 | 176,126,794 |
-| 22 | Bitcoin Cash | BCH | 3,642,234,448 | 88,856,321 |
-| 23 | NEAR Protocol | NEAR | 3,412,879,801 | 371,205,665 |
-| 24 | Tether Gold | XAUT | 3,002,661,711 | 218,092,074 |
-| 25 | Ripple USD | RLUSD | 2,981,797,862 | 421,766,385 |
-| 26 | Bitway | BTW | 2,958,483,088 | 55,361,595 |
-| 27 | Litecoin | LTC | 2,837,224,825 | 281,073,187 |
-| 28 | Canton | CC | 2,788,163,061 | 11,107,956 |
-| 29 | Global Dollar | USDG | 2,515,007,578 | 288,709,850 |
-| 30 | Avalanche | AVAX | 2,502,403,179 | 130,728,946 |
-| 31 | PayPal USD | PYUSD | 2,476,148,338 | 141,801,200 |
-| 32 | Sui | SUI | 2,387,377,967 | 181,883,006 |
-| 33 | Circle USYC | USYC | 2,370,024,500 | 0.0 |
-| 34 | Ondo US Dollar Yield | USDY | 2,361,999,096 | 4,800,830 |
-| 35 | Uniswap | UNI | 2,270,925,791 | 173,464,796 |
-| 36 | Spiko Amundi Overnight Swap Fund (EUR) | EURSAFO | 2,231,006,289 | 0.0 |
-| 37 | Gram (prev. Toncoin) | GRAM | 2,178,305,972 | 29,010,317 |
-| 38 | USD1 | USD1 | 2,095,420,394 | 515,097,479 |
-| 39 | BlackRock USD Institutional Digital Liquidity Fund | BUIDL | 2,084,171,504 | 0.0 |
-| 40 | Hedera | HBAR | 2,068,306,793 | 46,568,967 |
-| 41 | Shiba Inu | SHIB | 1,902,461,184 | 35,429,096 |
-| 42 | Cronos | CRO | 1,764,128,262 | 4,272,787 |
-| 43 | OKB | OKB | 1,704,939,741 | 19,087,002 |
-| 44 | Bittensor | TAO | 1,693,084,466 | 67,272,765 |
-| 45 | United Stables | U | 1,676,687,773 | 181,581,262 |
-| 46 | Quant | QNT | 1,659,853,121 | 34,989,277 |
-| 47 | PAX Gold | PAXG | 1,620,972,572 | 106,334,484 |
-| 48 | Falcon USD | USDF | 1,576,068,916 | 932,021 |
-| 49 | Pepe | PEPE | 1,512,186,762 | 233,414,646 |
-| 50 | Open USD | OUSD | 1,503,097,968 | 7,569,567 |
-| 51 | USDD | USDD | 1,432,683,468 | 2,004,478 |
-| 52 | Aave | AAVE | 1,371,459,558 | 134,268,342 |
-| 53 | BFUSD | BFUSD | 1,318,518,150 | 2,464,463 |
-| 54 | Rain | RAIN | 1,305,271,813 | 8,653,285 |
-| 55 | Ethena | ENA | 1,277,295,249 | 165,425,835 |
-| 56 | Pieverse | PIEVERSE | 1,264,529,282 | 16,738,507 |
-| 57 | MemeCore | M | 1,232,200,311 | 1,717,253 |
-| 58 | JUST | JST | 1,168,600,926 | 20,267,731 |
-| 59 | HTX DAO | HTX | 1,151,971,781 | 32,275,130 |
-| 60 | USDGO | USDGO | 1,060,470,220 | 24,211,133 |
-| 61 | Venice Token | VVV | 1,059,362,972 | 53,638,809 |
-| 62 | Ondo | ONDO | 1,054,493,122 | 50,835,942 |
-| 63 | Aster | ASTER | 991,194,577 | 45,028,123 |
-| 64 | Sky | SKY | 939,230,086 | 8,566,162 |
-| 65 | Polkadot | DOT | 917,895,430 | 65,115,735 |
-| 66 | Bitget Token | BGB | 901,856,040 | 5,162,999 |
-| 67 | Morpho | MORPHO | 897,334,868 | 12,514,668 |
-| 68 | Algorand | ALGO | 877,995,106 | 127,836,293 |
-| 69 | Internet Computer | ICP | 863,136,935 | 26,881,776 |
-| 70 | Pump.fun | PUMP | 826,653,987 | 50,195,201 |
-| 71 | Mantle | MNT | 809,645,229 | 12,503,194 |
-| 72 | Invesco Short Duration US Government Securities Fund | USTB | 798,940,436 | 0.0 |
-| 73 | Worldcoin | WLD | 769,603,639 | 69,192,447 |
-| 74 | GHO | GHO | 763,606,851 | 1,816,444 |
-| 75 | Ethereum Classic | ETC | 718,666,221 | 13,371,358 |
-| 76 | Gate | GT | 718,060,305 | 11,987,556 |
-| 77 | SoFiUSD | SOFID | 711,645,350 | 92,506,956 |
-| 78 | Kaspa | KAS | 680,288,607 | 7,358,921 |
-| 79 | Midnight | NIGHT | 676,977,162 | 10,114,259 |
-| 80 | Arbitrum | ARB | 668,358,683 | 57,748,916 |
-| 81 | POL (ex-MATIC) | POL | 657,623,346 | 32,886,562 |
-| 82 | Jupiter | JUP | 633,004,997 | 36,888,356 |
-| 83 | KuCoin | KCS | 623,850,153 | 3,421,762 |
-| 84 | Janus Henderson Anemoy AAA CLO Fund | JAAA | 613,277,039 | 0.0 |
-| 85 | Render | RENDER | 598,886,314 | 20,993,689 |
-| 86 | Pearl | PEARL | 594,365,913 | 8,629,052 |
-| 87 | Pi Network | PI | 567,329,237 | 1,838,196 |
-| 88 | Beldex | BDX | 548,640,850 | 5,946,872 |
-| 89 | Cosmos Hub | ATOM | 546,563,819 | 22,661,095 |
-| 90 | Usual USD | USD0 | 534,883,895 | 1,237,880 |
-| 91 | NEXO | NEXO | 525,795,959 | 1,840,775 |
-| 92 | EURC | EURC | 521,682,562 | 40,643,428 |
-| 93 | 币安人生 (BinanceLife) | 币安人生 | 502,906,218 | 4,056,265 |
-| 94 | TrueUSD | TUSD | 493,720,602 | 12,903,154 |
-| 95 | Lighter | LIT | 492,332,122 | 31,396,620 |
-| 96 | Spiko EU T-Bills Money Market Fund | EUTBL | 485,567,379 | 0.0 |
-| 97 | Injective | INJ | 484,157,626 | 57,277,348 |
-| 98 | XDC Network | XDC | 478,129,333 | 8,539,327 |
-| 99 | PancakeSwap | CAKE | 466,463,260 | 30,273,267 |
-| 100 | LayerZero | ZRO | 412,522,576 | 32,315,587 |
+| 1 | Bitcoin | BTC | 958,674,280,294 | 27,272,821,193 |
+| 2 | Ethereum | ETH | 178,770,047,195 | 7,603,422,900 |
+| 3 | Tether | USDT | 171,824,675,837 | 40,336,063,739 |
+| 4 | USDC | USDC | 69,703,961,832 | 11,005,799,325 |
+| 5 | BNB | BNB | 59,015,143,629 | 581,062,764 |
+| 6 | XRP | XRP | 49,837,922,675 | 1,240,253,979 |
+| 7 | Solana | SOL | 34,512,577,703 | 3,292,214,092 |
+| 8 | Figure Heloc | FIGR_HELOC | 29,345,701,525 | 24,390,187 |
+| 9 | TRON | TRX | 25,571,902,308 | 443,446,809 |
+| 10 | Hyperliquid | HYPE | 14,208,016,893 | 665,831,505 |
+| 11 | Zcash | ZEC | 12,608,072,214 | 675,043,342 |
+| 12 | LEO Token | LEO | 8,549,532,407 | 745,647 |
+| 13 | Dogecoin | DOGE | 7,528,323,156 | 338,025,650 |
+| 14 | USDS | USDS | 7,125,495,343 | 315,266,457 |
+| 15 | Monero | XMR | 6,214,981,016 | 40,414,208 |
+| 16 | WhiteBIT Coin | WBT | 5,829,450,421 | 118,278,224 |
+| 17 | Chainlink | LINK | 5,585,388,968 | 197,419,248 |
+| 18 | Cardano | ADA | 4,751,775,681 | 154,338,726 |
+| 19 | Ethena USDe | USDE | 4,665,115,558 | 88,273,958 |
+| 20 | Stellar | XLM | 4,400,832,850 | 192,618,538 |
+| 21 | Dai | DAI | 4,208,871,414 | 133,038,703 |
+| 22 | Bitcoin Cash | BCH | 3,751,753,997 | 113,407,975 |
+| 23 | NEAR Protocol | NEAR | 3,398,581,741 | 342,198,183 |
+| 24 | Tether Gold | XAUT | 2,998,655,787 | 111,513,240 |
+| 25 | Litecoin | LTC | 2,985,656,308 | 355,443,444 |
+| 26 | Ripple USD | RLUSD | 2,935,338,727 | 421,465,097 |
+| 27 | Canton | CC | 2,800,836,724 | 7,553,149 |
+| 28 | Bitway | BTW | 2,696,550,424 | 79,779,250 |
+| 29 | Avalanche | AVAX | 2,666,459,857 | 127,292,635 |
+| 30 | Global Dollar | USDG | 2,538,250,964 | 292,512,078 |
+| 31 | Circle USYC | USYC | 2,521,087,262 | 0.0 |
+| 32 | PayPal USD | PYUSD | 2,487,909,827 | 73,576,079 |
+| 33 | Sui | SUI | 2,442,074,761 | 166,450,233 |
+| 34 | Ondo US Dollar Yield | USDY | 2,362,562,144 | 1,195,425 |
+| 35 | Uniswap | UNI | 2,316,366,175 | 164,886,336 |
+| 36 | Spiko Amundi Overnight Swap Fund (EUR) | EURSAFO | 2,250,045,801 | 0.0 |
+| 37 | Gram (prev. Toncoin) | GRAM | 2,229,369,466 | 27,925,849 |
+| 38 | Hedera | HBAR | 2,111,920,461 | 38,969,228 |
+| 39 | BlackRock USD Institutional Digital Liquidity Fund | BUIDL | 2,084,397,349 | 0.0 |
+| 40 | USD1 | USD1 | 2,078,286,297 | 404,197,482 |
+| 41 | Shiba Inu | SHIB | 1,912,235,933 | 38,861,183 |
+| 42 | OKB | OKB | 1,820,738,820 | 25,255,327 |
+| 43 | Cronos | CRO | 1,781,733,149 | 3,880,101 |
+| 44 | Bittensor | TAO | 1,736,009,897 | 111,427,224 |
+| 45 | United Stables | U | 1,678,640,229 | 151,394,742 |
+| 46 | Quant | QNT | 1,661,475,195 | 32,741,099 |
+| 47 | PAX Gold | PAXG | 1,620,438,712 | 65,584,346 |
+| 48 | Falcon USD | USDF | 1,576,115,042 | 766,313 |
+| 49 | Pepe | PEPE | 1,537,486,255 | 227,033,287 |
+| 50 | Open USD | OUSD | 1,493,979,864 | 2,534,662 |
+| 51 | USDD | USDD | 1,447,615,160 | 566,161 |
+| 52 | Ethena | ENA | 1,398,451,310 | 211,888,645 |
+| 53 | Aave | AAVE | 1,365,512,850 | 122,020,212 |
+| 54 | BFUSD | BFUSD | 1,318,625,820 | 1,524,028 |
+| 55 | Pieverse | PIEVERSE | 1,314,993,968 | 6,475,936 |
+| 56 | Rain | RAIN | 1,297,377,472 | 8,609,210 |
+| 57 | MemeCore | M | 1,228,060,113 | 834,371 |
+| 58 | JUST | JST | 1,201,189,182 | 27,577,730 |
+| 59 | HTX DAO | HTX | 1,152,067,072 | 36,261,066 |
+| 60 | USDGO | USDGO | 1,127,570,833 | 23,024,424 |
+| 61 | Venice Token | VVV | 1,106,378,322 | 49,730,603 |
+| 62 | Ondo | ONDO | 1,068,811,211 | 53,957,894 |
+| 63 | Aster | ASTER | 996,146,320 | 45,574,856 |
+| 64 | Sky | SKY | 944,052,480 | 7,868,467 |
+| 65 | Polkadot | DOT | 939,225,846 | 69,098,040 |
+| 66 | Morpho | MORPHO | 914,427,832 | 9,763,746 |
+| 67 | Algorand | ALGO | 908,458,863 | 105,967,062 |
+| 68 | Bitget Token | BGB | 906,155,738 | 6,424,119 |
+| 69 | Internet Computer | ICP | 851,354,313 | 25,993,694 |
+| 70 | Pump.fun | PUMP | 825,225,664 | 47,401,067 |
+| 71 | Mantle | MNT | 789,952,957 | 13,613,394 |
+| 72 | Worldcoin | WLD | 780,246,288 | 65,862,982 |
+| 73 | Invesco Short Duration US Government Securities Fund | USTB | 757,888,729 | 0.0 |
+| 74 | Gate | GT | 729,885,049 | 5,470,124 |
+| 75 | Ethereum Classic | ETC | 728,870,646 | 14,075,982 |
+| 76 | Arbitrum | ARB | 713,401,368 | 61,745,729 |
+| 77 | SoFiUSD | SOFID | 712,524,710 | 76,712,823 |
+| 78 | GHO | GHO | 709,590,873 | 850,947 |
+| 79 | POL (ex-MATIC) | POL | 665,697,026 | 33,018,929 |
+| 80 | Kaspa | KAS | 664,298,064 | 7,739,254 |
+| 81 | Midnight | NIGHT | 659,314,075 | 9,043,522 |
+| 82 | Jupiter | JUP | 655,908,933 | 37,859,957 |
+| 83 | Pearl | PEARL | 649,961,724 | 14,645,866 |
+| 84 | Janus Henderson Anemoy AAA CLO Fund | JAAA | 613,278,775 | 0.0 |
+| 85 | Pi Network | PI | 612,178,874 | 6,335,360 |
+| 86 | KuCoin | KCS | 602,263,306 | 3,626,662 |
+| 87 | Render | RENDER | 594,968,081 | 18,874,020 |
+| 88 | Beldex | BDX | 552,593,296 | 5,786,828 |
+| 89 | NEXO | NEXO | 546,996,025 | 2,458,096 |
+| 90 | Cosmos Hub | ATOM | 546,802,356 | 21,379,127 |
+| 91 | Usual USD | USD0 | 534,542,838 | 209,265 |
+| 92 | EURC | EURC | 520,926,009 | 24,794,490 |
+| 93 | Injective | INJ | 496,545,646 | 51,031,627 |
+| 94 | TrueUSD | TUSD | 493,929,666 | 11,536,422 |
+| 95 | 币安人生 (BinanceLife) | 币安人生 | 488,132,013 | 4,839,369 |
+| 96 | Spiko EU T-Bills Money Market Fund | EUTBL | 487,494,963 | 0.0 |
+| 97 | XDC Network | XDC | 487,130,526 | 8,275,773 |
+| 98 | Lighter | LIT | 480,927,375 | 23,454,157 |
+| 99 | PancakeSwap | CAKE | 472,829,939 | 25,556,073 |
+| 100 | LayerZero | ZRO | 427,860,627 | 30,717,875 |
